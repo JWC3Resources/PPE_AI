@@ -3,8 +3,7 @@
 
 **Book:** *Petroleum Production Engineering with Classical AI, Machine Learning, Neural Networks and Deep Learning*  
 **Author:** Mansoor Zoveidavianpoor  
-PhD · Chartered Petroleum Engineer (EI, UK) · SPE Member 3252576  
-Senior Petroleum & Environmental Assessment Officer, DEECA, Victoria, Australia  
+PhD · Chartered Petroleum Engineer (EI, UK)
 
 ---
 
